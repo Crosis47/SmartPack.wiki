@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/branding/smartpack-mini-icon.png" alt="SmartPack icon" width="72">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/branding/smartpack-icon-square.png" alt="SmartPack icon" width="72">
 </p>
 
 **SmartPack**
