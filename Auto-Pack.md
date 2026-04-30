@@ -171,16 +171,4 @@ message:
   Failed automatic attempts can stay in the actionbar instead of filling chat.
 </p>
 
-<details>
-  <summary>View larger inventory-full actionbar screenshot</summary>
-
-  <p align="center">
-    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png" alt="Auto-pack inventory-full actionbar warning showing the number of slots needed" width="100%">
-    </a>
-    <br><strong>Inventory-full actionbar</strong>
-  </p>
-
-</details>
-
 Auto-pack uses the same core conversion flow as manual packing, including recipe validation, player exclusions, inventory simulation, multi-tier chaining, and inventory-full checks.

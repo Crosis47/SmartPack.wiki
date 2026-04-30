@@ -8,18 +8,6 @@ Players can use `/pack exclude` to choose configured input materials that SmartP
   </a>
 </p>
 
-<details>
-  <summary>View larger exclusion menu screenshot</summary>
-
-  <p align="center">
-    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="100%">
-    </a>
-    <br><strong>Player exclusions overview</strong>
-  </p>
-
-</details>
-
 ## Menu Controls
 
 | Action | Behavior |
