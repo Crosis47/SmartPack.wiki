@@ -18,7 +18,7 @@ If an output would not fit, that conversion is left unchanged.
 ## Inventory-Full Handling
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/10.png" alt="Inventory full warning after attempting to pack redstone" width="820">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/inventory-full-summary.png" alt="Inventory full warning after attempting to pack redstone" width="820">
 </p>
 
 Manual packing can send an inventory-full line for blocked conversions and a final summary:
@@ -37,6 +37,10 @@ message:
   auto_pack:
     inventory_full_actionbar: "Pack blocked: need [slots] more slot(s)."
 ```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png" alt="Auto-pack blocked actionbar warning for an inventory with too few free slots" width="820">
+</p>
 
 ## Nearby Pickup Slot Estimates
 

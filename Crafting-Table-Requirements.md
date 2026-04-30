@@ -37,12 +37,12 @@ requirements:
 <table>
   <tr>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/9.png" alt="Packing near a crafting table succeeds" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/crafting-table-nearby-success.png" alt="Packing near a crafting table succeeds" width="100%">
       <br><strong>Nearby crafting table accepted</strong><br>
       Standing within range lets recipes run when nearby mode is enabled.
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/8.png" alt="Crafting table required error message" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/crafting-table-required-failure.png" alt="Crafting table required error message" width="100%">
       <br><strong>Out-of-range protection</strong><br>
       Players get a clear message when a recipe requires a crafting table and none is close enough.
     </td>

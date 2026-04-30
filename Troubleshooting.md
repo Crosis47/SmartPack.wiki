@@ -12,6 +12,10 @@ Check:
 - The player satisfies the crafting-table requirement for that recipe.
 - The configured input and output material names are valid.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/nothing-to-pack-message.png" alt="No valid materials to pack message" width="820">
+</p>
+
 ## Player Lacks Permission
 
 Permissions:
@@ -121,6 +125,10 @@ activation:
 
 Set it to true if players should be able to use `/pack` while carrying a Smart Packer.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png" alt="Smart Packer required message when command use needs the item" width="820">
+</p>
+
 ## Config Changes Did Not Apply
 
 Run:
@@ -128,6 +136,10 @@ Run:
 ```text
 /pack reload
 ```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png" alt="SmartPack config reloaded message after running pack reload" width="820">
+</p>
 
 If the change affects `activation.mode`, restart the server.
 

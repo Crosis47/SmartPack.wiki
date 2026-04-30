@@ -55,3 +55,9 @@ When that setting is true, `/pack` works only if the player is carrying a Smart 
 ## Reload Behavior
 
 `/pack reload` reloads `config.yml`, refreshes validation, refreshes the Smart Packer recipe, reloads persistent player settings from SQLite, and cleans up leftover Smart Packer items when command mode is active.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png" alt="SmartPack config reloaded confirmation message" width="820">
+  <br><strong>Reload confirmation</strong><br>
+  Successful reloads confirm that the active config was refreshed.
+</p>

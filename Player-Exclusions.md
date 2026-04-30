@@ -3,7 +3,7 @@
 Players can use `/pack exclude` to choose configured input materials that SmartPack should skip.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/3.png" alt="SmartPack Exclusions menu showing configured inputs" width="560">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="560">
 </p>
 
 ## Menu Controls
@@ -39,17 +39,17 @@ They remain active across sessions until the player toggles the material again i
 <table>
   <tr>
     <td width="33%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/4-1.png" alt="Tooltip for a normal non-excluded wheat entry" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-tooltip-normal.png" alt="Tooltip for a normal non-excluded wheat entry" width="100%">
       <br><strong>Normal input</strong><br>
       The material is eligible for packing.
     </td>
     <td width="33%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/4-2.png" alt="Tooltip for a temporary next-run exclusion" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-tooltip-next-run.png" alt="Tooltip for a temporary next-run exclusion" width="100%">
       <br><strong>Next-run skip</strong><br>
       The material is skipped once.
     </td>
     <td width="33%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/4-3.png" alt="Tooltip for a persistent copper ingot exclusion" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-tooltip-persistent.png" alt="Tooltip for a persistent copper ingot exclusion" width="100%">
       <br><strong>Persistent skip</strong><br>
       The material remains skipped.
     </td>
@@ -61,12 +61,12 @@ They remain active across sessions until the player toggles the material again i
 <table>
   <tr>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/5.png" alt="Exclusion Help tooltip explaining menu controls" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-help-tooltip.png" alt="Exclusion Help tooltip explaining menu controls" width="100%">
       <br><strong>Built-in help</strong><br>
       The info item explains left-click, right-click, glowing slots, apply, and cancel behavior.
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/6.png" alt="Cancel Changes tooltip in the exclusion menu" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-controls-apply-cancel.png" alt="Cancel Changes tooltip in the exclusion menu" width="100%">
       <br><strong>Apply and cancel</strong><br>
       Bottom-row controls let players keep or discard edits from the current menu session.
     </td>
@@ -84,7 +84,7 @@ message:
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/7.png" alt="Excluded iron nuggets skipped while gold nuggets pack" width="760">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-skipped-materials-message.png" alt="Excluded iron nuggets skipped while gold nuggets pack" width="760">
 </p>
 
 ## Admin Notes

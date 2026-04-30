@@ -61,24 +61,24 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 <table>
   <tr>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/1.png" alt="Iron ingots packed into iron blocks with chat summary" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-iron-success.png" alt="Iron ingots packed into iron blocks with chat summary" width="100%">
       <br><strong>Fast inventory packing</strong><br>
       Large stacks compress directly from the player inventory, with chat summarizing the result.
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/2.png" alt="Gold nuggets packed through ingots into gold blocks" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png" alt="Gold nuggets packed through ingots into gold blocks" width="100%">
       <br><strong>Multi-tier compression</strong><br>
       Tiered recipes can continue in one run, such as nuggets turning into blocks with leftovers preserved.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/3.png" alt="SmartPack Exclusions menu showing configured inputs" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="100%">
       <br><strong>Player exclusions</strong><br>
       Players can skip specific configured inputs for one run or persistently.
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/10.png" alt="Inventory full warning after attempting to pack redstone" width="100%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/inventory-full-summary.png" alt="Inventory full warning after attempting to pack redstone" width="100%">
       <br><strong>Inventory safety</strong><br>
       Blocked conversions leave inventories unchanged and explain how many extra slots are needed.
     </td>

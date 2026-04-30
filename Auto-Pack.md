@@ -33,6 +33,12 @@ In Smart Packer item mode, players can also shift-right-click the Smart Packer i
 
 The preference is stored in `player-exclusions.db`.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-toggle-enabled.png" alt="Auto-pack enabled message after toggling the player preference" width="820">
+  <br><strong>Player auto-pack toggle</strong><br>
+  Players get immediate feedback when their saved auto-pack preference changes.
+</p>
+
 ## Default Preference
 
 ```yml
@@ -61,6 +67,21 @@ auto_pack:
 | `crafting_table_nearby` | Runs when a player enters the configured crafting-table range |
 
 Crafting-table triggers apply only in `COMMAND` mode, only when `requirements.crafting_table_mode` is `NEARBY_ONLY` or `INVENTORY_OR_NEARBY`, and are skipped for `INVENTORY_OR_NEARBY` when the player already has a crafting table in inventory.
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-pickup-actionbar-success.png" alt="Auto-pack pickup trigger compressing loose iron into ingots and nuggets" width="100%">
+      <br><strong>Pickup trigger</strong><br>
+      Automatic packing can react after items enter the player's inventory.
+    </td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-crafting-table-trigger.png" alt="Auto-pack trigger packing redstone after crafting-table access is available" width="100%">
+      <br><strong>Crafting-table trigger</strong><br>
+      Requirement-aware triggers can run when crafting-table access becomes available.
+    </td>
+  </tr>
+</table>
 
 ## Timing
 
@@ -116,5 +137,11 @@ message:
     actionbar: "Packed into [items]."
     inventory_full_actionbar: "Pack blocked: need [slots] more slot(s)."
 ```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png" alt="Auto-pack inventory-full actionbar warning showing the number of slots needed" width="820">
+  <br><strong>Inventory-full actionbar</strong><br>
+  Failed automatic attempts can stay in the actionbar instead of filling chat.
+</p>
 
 Auto-pack uses the same core conversion flow as manual packing, including recipe validation, player exclusions, inventory simulation, multi-tier chaining, and inventory-full checks.

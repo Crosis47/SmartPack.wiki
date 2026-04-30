@@ -46,36 +46,48 @@ Additional assets:
 | File | Suggested Use |
 | --- | --- |
 | `docs/branding/smartpack-branding.png` | Full branding reference |
-| `docs/branding/smartpack-mini-icon.png` | Sidebar or small page accents |
+| `docs/branding/smartpack-mini-icon.png` | Optional tiny icon variant for constrained spaces |
 
 ## Screenshot Catalog
 
 | File | Suggested Wiki Use |
 | --- | --- |
-| `docs/screenshots/1.png` | Basic iron ingot to block packing |
-| `docs/screenshots/2.png` | Multi-tier gold nugget to block packing |
-| `docs/screenshots/3.png` | Exclusion menu overview |
-| `docs/screenshots/4-1.png` | Normal exclusion menu item state |
-| `docs/screenshots/4-2.png` | One-time next-run exclusion state |
-| `docs/screenshots/4-3.png` | Persistent exclusion state |
-| `docs/screenshots/5.png` | Exclusion help tooltip |
-| `docs/screenshots/6.png` | Apply and cancel controls |
-| `docs/screenshots/7.png` | Skipped excluded material feedback |
-| `docs/screenshots/8.png` | Crafting table requirement failure |
-| `docs/screenshots/9.png` | Nearby crafting table success |
-| `docs/screenshots/10.png` | Inventory-full warning |
-| `docs/screenshots/11.png` | Smart Packer crafting recipe |
-| `docs/screenshots/12.png` | Smart Packer activation in inventory |
+| `docs/screenshots/manual-pack-iron-success.png` | Basic iron packing and manual success summary |
+| `docs/screenshots/manual-pack-gold-chain.png` | Multi-tier gold nugget to block packing |
+| `docs/screenshots/inventory-full-summary.png` | Manual inventory-full warning and slot summary |
+| `docs/screenshots/smart-packer-recipe.png` | Smart Packer crafting recipe |
+| `docs/screenshots/smart-packer-activation-success.png` | Smart Packer tooltip and activation result |
+| `docs/screenshots/smart-packer-tooltip.png` | Alternate close tooltip-only Smart Packer shot |
+| `docs/screenshots/smart-packer-required-message.png` | Command-use item requirement message |
+| `docs/screenshots/auto-pack-toggle-enabled.png` | Auto-pack preference toggle confirmation |
+| `docs/screenshots/auto-pack-pickup-actionbar-success.png` | Pickup-triggered auto-pack actionbar success |
+| `docs/screenshots/auto-pack-crafting-table-trigger.png` | Crafting-table-triggered auto-pack success |
+| `docs/screenshots/auto-pack-inventory-full-actionbar.png` | Auto-pack inventory-full actionbar warning |
+| `docs/screenshots/exclusions-menu-overview.png` | Exclusion menu overview |
+| `docs/screenshots/exclusions-tooltip-normal.png` | Normal exclusion menu item state |
+| `docs/screenshots/exclusions-tooltip-next-run.png` | One-time next-run exclusion state |
+| `docs/screenshots/exclusions-tooltip-persistent.png` | Persistent exclusion state |
+| `docs/screenshots/exclusions-help-tooltip.png` | Exclusion help tooltip |
+| `docs/screenshots/exclusions-controls-apply-cancel.png` | Apply and cancel controls |
+| `docs/screenshots/exclusions-skipped-materials-message.png` | Skipped excluded material feedback |
+| `docs/screenshots/crafting-table-required-failure.png` | Crafting table requirement failure |
+| `docs/screenshots/crafting-table-nearby-success.png` | Nearby crafting table success |
+| `docs/screenshots/nothing-to-pack-message.png` | No valid materials troubleshooting message |
+| `docs/screenshots/reload-success.png` | Config reload success confirmation |
 
 ## Recommended Image Placement
 
 | Page | Assets |
 | --- | --- |
-| `Home` | `smartpack-hero.png`, `smartpack-features.png`, screenshots `1`, `2`, `3`, `10` |
-| `Player Exclusions` | screenshots `3`, `4-1`, `4-2`, `4-3`, `5`, `6`, `7` |
-| `Activation Modes` | screenshots `11`, `12` |
-| `Crafting Table Requirements` | screenshots `8`, `9` |
-| `Safety and Validation` | screenshot `10` |
+| `Home` | `smartpack-hero.png`, `smartpack-features.png`, `manual-pack-iron-success.png`, `manual-pack-gold-chain.png`, `exclusions-menu-overview.png`, `inventory-full-summary.png` |
+| `Activation Modes` | `smart-packer-activation-success.png`, `smart-packer-required-message.png`, `smart-packer-recipe.png` |
+| `Auto-Pack` | `auto-pack-toggle-enabled.png`, `auto-pack-pickup-actionbar-success.png`, `auto-pack-crafting-table-trigger.png`, `auto-pack-inventory-full-actionbar.png` |
+| `Player Exclusions` | `exclusions-menu-overview.png`, `exclusions-tooltip-normal.png`, `exclusions-tooltip-next-run.png`, `exclusions-tooltip-persistent.png`, `exclusions-help-tooltip.png`, `exclusions-controls-apply-cancel.png`, `exclusions-skipped-materials-message.png` |
+| `Crafting Table Requirements` | `crafting-table-required-failure.png`, `crafting-table-nearby-success.png` |
+| `Recipe Configuration` | `manual-pack-gold-chain.png` |
+| `Safety and Validation` | `inventory-full-summary.png`, `auto-pack-inventory-full-actionbar.png` |
+| `Commands and Permissions` | `reload-success.png` |
+| `Troubleshooting` | `nothing-to-pack-message.png`, `smart-packer-required-message.png`, `reload-success.png` |
 
 ## Alt Text Pattern
 
