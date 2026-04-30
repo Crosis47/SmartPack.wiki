@@ -2,7 +2,7 @@
 
 SmartPack includes ready-to-use branding and screenshot assets in the repository under `docs/branding` and `docs/screenshots`.
 
-Use raw GitHub URLs when embedding these images in GitHub Wiki pages.
+Use raw GitHub URLs when embedding these images in GitHub Wiki pages. Embedded screenshot images are clickable and open the full-size PNG.
 
 Base URL:
 

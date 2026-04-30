@@ -74,7 +74,9 @@ pack:
 With enough gold nuggets, SmartPack can pack nuggets into ingots, then continue into gold blocks without requiring the player to run `/pack` multiple times.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png" alt="Gold nuggets packed through ingots into gold blocks" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png" alt="Gold nuggets packed through ingots into gold blocks" width="820" title="Click to view full size">
+  </a>
 </p>
 
 ## Ordering

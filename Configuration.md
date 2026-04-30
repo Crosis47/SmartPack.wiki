@@ -79,7 +79,7 @@ auto_pack:
   delay_ticks: 2
 ```
 
-Auto-pack is disabled by default. Players need both `smartpack.use` and `smartpack.auto`, and each player must have their preference enabled through `/pack auto` unless `auto_pack.default_enabled` is changed.
+Auto-pack is disabled by default. Players need both `smartpack.use` and `smartpack.auto`, and each player must have their preference enabled through `/pack auto` in command mode or through the Smart Packer item in item mode unless `auto_pack.default_enabled` is changed.
 
 See [[Auto-Pack]] for trigger and mode details.
 

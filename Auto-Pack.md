@@ -16,25 +16,27 @@ Auto-pack runs only when all of these are true:
 | Requirement | Details |
 | --- | --- |
 | Server enabled | `auto_pack.enabled: true` |
-| Player preference enabled | `/pack auto` or saved default |
+| Player preference enabled | `/pack auto` in command mode, shift-right-clicking a Smart Packer in item mode, or saved default |
 | Permission | Player has `smartpack.use` and `smartpack.auto` |
 | Mode allowed | Current activation mode is enabled under `auto_pack.modes.*` |
 | Trigger enabled | The matching `auto_pack.triggers.*` setting is true |
 
 ## Player Toggle
 
-Players can toggle their saved preference with:
+In command mode, players can toggle their saved preference with:
 
 ```text
 /pack auto
 ```
 
-In Smart Packer item mode, players can also shift-right-click the Smart Packer item to enable auto-pack if item-mode auto-pack is available.
+In Smart Packer item mode, players enable auto-pack by shift-right-clicking the Smart Packer item if item-mode auto-pack is available. `/pack auto` is hidden from tab completion in this mode and directs players back to the item if typed manually.
 
 The preference is stored in `player-exclusions.db`.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-toggle-enabled.png" alt="Auto-pack enabled message after toggling the player preference" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-toggle-enabled.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-toggle-enabled.png" alt="Auto-pack enabled message after toggling the player preference" width="820" title="Click to view full size">
+  </a>
   <br><strong>Player auto-pack toggle</strong><br>
   Players get immediate feedback when their saved auto-pack preference changes.
 </p>
@@ -71,12 +73,16 @@ Crafting-table triggers apply only in `COMMAND` mode, only when `requirements.cr
 <table>
   <tr>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-pickup-actionbar-success.png" alt="Auto-pack pickup trigger compressing loose iron into ingots and nuggets" width="100%">
+      <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-pickup-actionbar-success.png">
+        <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-pickup-actionbar-success.png" alt="Auto-pack pickup trigger compressing loose iron into ingots and nuggets" width="100%" title="Click to view full size">
+      </a>
       <br><strong>Pickup trigger</strong><br>
       Automatic packing can react after items enter the player's inventory.
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-crafting-table-trigger.png" alt="Auto-pack trigger packing redstone after crafting-table access is available" width="100%">
+      <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-crafting-table-trigger.png">
+        <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-crafting-table-trigger.png" alt="Auto-pack trigger packing redstone after crafting-table access is available" width="100%" title="Click to view full size">
+      </a>
       <br><strong>Crafting-table trigger</strong><br>
       Requirement-aware triggers can run when crafting-table access becomes available.
     </td>
@@ -139,7 +145,9 @@ message:
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png" alt="Auto-pack inventory-full actionbar warning showing the number of slots needed" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png" alt="Auto-pack inventory-full actionbar warning showing the number of slots needed" width="820" title="Click to view full size">
+  </a>
   <br><strong>Inventory-full actionbar</strong><br>
   Failed automatic attempts can stay in the actionbar instead of filling chat.
 </p>

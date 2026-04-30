@@ -1,6 +1,6 @@
 # Commands and Permissions
 
-SmartPack exposes one player-facing command, `/pack`, with subcommands for exclusions, auto-pack, and config reloads.
+SmartPack exposes one player-facing command, `/pack`, with subcommands for exclusions, command-mode auto-pack, and config reloads.
 
 ## Commands
 
@@ -8,10 +8,10 @@ SmartPack exposes one player-facing command, `/pack`, with subcommands for exclu
 | --- | --- | --- |
 | `/pack` | Pack configured materials the player is carrying | `smartpack.use` |
 | `/pack exclude` | Open the player exclusion menu | `smartpack.use` |
-| `/pack auto` | Toggle automatic packing for the player | `smartpack.use` and `smartpack.auto` |
+| `/pack auto` | Toggle automatic packing for the player in command mode | `smartpack.use` and `smartpack.auto` |
 | `/pack reload` | Reload plugin configuration | `smartpack.reload` |
 
-`/pack`, `/pack exclude`, and `/pack auto` are player-only. `/pack reload` can be run by any command sender with permission.
+`/pack`, `/pack exclude`, and `/pack auto` are player-only. `/pack auto` is tab-completed only in command mode. `/pack reload` can be run by any command sender with permission.
 
 ## Permissions
 
@@ -52,12 +52,16 @@ activation:
 
 When that setting is true, `/pack` works only if the player is carrying a Smart Packer.
 
+Auto mode in Smart Packer item mode is enabled by shift-right-clicking the Smart Packer item. `/pack auto` is not offered in tab completion for this mode; if typed manually, it tells the player to use the Smart Packer item.
+
 ## Reload Behavior
 
 `/pack reload` reloads `config.yml`, refreshes validation, refreshes the Smart Packer recipe, reloads persistent player settings from SQLite, and cleans up leftover Smart Packer items when command mode is active.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png" alt="SmartPack config reloaded confirmation message" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png" alt="SmartPack config reloaded confirmation message" width="820" title="Click to view full size">
+  </a>
   <br><strong>Reload confirmation</strong><br>
   Successful reloads confirm that the active config was refreshed.
 </p>

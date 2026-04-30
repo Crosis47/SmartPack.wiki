@@ -51,7 +51,9 @@ In Smart Packer item mode:
 The Smart Packer tooltip lists both interactions, and the same inventory view can show the result of a completed pack run.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png" alt="Smart Packer tooltip shown after packing materials from inventory" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png" alt="Smart Packer tooltip shown after packing materials from inventory" width="820" title="Click to view full size">
+  </a>
   <br><strong>Smart Packer interactions</strong><br>
   The tooltip documents right-click and shift-right-click behavior while the chat summary shows a completed pack run.
 </p>
@@ -69,7 +71,9 @@ activation:
 When enabled, `/pack` still requires the player to have a Smart Packer in their inventory.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png" alt="Error message requiring a Smart Packer item before using the command" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png" alt="Error message requiring a Smart Packer item before using the command" width="820" title="Click to view full size">
+  </a>
   <br><strong>Smart Packer required</strong><br>
   Command access in item mode can still require the crafted Smart Packer item.
 </p>
@@ -95,7 +99,9 @@ activation:
 Recipe rows must be 1 to 3 characters wide, all rows must have the same width, and every non-space key in the shape must have a valid item material under `ingredients`.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-recipe.png" alt="Smart Packer crafting recipe in the crafting table interface" width="640">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-recipe.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-recipe.png" alt="Smart Packer crafting recipe in the crafting table interface" width="640" title="Click to view full size">
+  </a>
   <br><strong>Crafted Smart Packer item</strong><br>
   The configured recipe creates a named crafting table item with a glint.
 </p>

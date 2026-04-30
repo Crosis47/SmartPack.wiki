@@ -13,7 +13,9 @@ Check:
 - The configured input and output material names are valid.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/nothing-to-pack-message.png" alt="No valid materials to pack message" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/nothing-to-pack-message.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/nothing-to-pack-message.png" alt="No valid materials to pack message" width="820" title="Click to view full size">
+  </a>
 </p>
 
 ## Player Lacks Permission
@@ -23,7 +25,7 @@ Permissions:
 | Action | Required Permission |
 | --- | --- |
 | Use `/pack` | `smartpack.use` |
-| Use `/pack auto` | `smartpack.use` and `smartpack.auto` |
+| Use `/pack auto` in command mode | `smartpack.use` and `smartpack.auto` |
 | Reload config | `smartpack.reload` |
 
 `smartpack.use` defaults to `true`, but permission plugins can override it.
@@ -69,7 +71,7 @@ Check all of these:
 - `auto_pack.enabled` is true.
 - The player has `smartpack.use`.
 - The player has `smartpack.auto`.
-- The player has enabled their preference with `/pack auto`.
+- The player has enabled their preference with `/pack auto` in command mode, or by shift-right-clicking the Smart Packer item in item mode.
 - The current activation mode is allowed under `auto_pack.modes.*`.
 - The relevant trigger is enabled under `auto_pack.triggers.*`.
 - The player is not still inside `auto_pack.cooldown_ticks`.
@@ -126,7 +128,9 @@ activation:
 Set it to true if players should be able to use `/pack` while carrying a Smart Packer.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png" alt="Smart Packer required message when command use needs the item" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-required-message.png" alt="Smart Packer required message when command use needs the item" width="820" title="Click to view full size">
+  </a>
 </p>
 
 ## Config Changes Did Not Apply
@@ -138,7 +142,9 @@ Run:
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png" alt="SmartPack config reloaded message after running pack reload" width="820">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/reload-success.png" alt="SmartPack config reloaded message after running pack reload" width="820" title="Click to view full size">
+  </a>
 </p>
 
 If the change affects `activation.mode`, restart the server.
