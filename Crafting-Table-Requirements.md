@@ -53,6 +53,25 @@ requirements:
   </tr>
 </table>
 
+<details>
+  <summary>View larger crafting-table requirement screenshots</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/crafting-table-nearby-success.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/crafting-table-nearby-success.png" alt="Packing near a crafting table succeeds" width="100%">
+    </a>
+    <br><strong>Nearby crafting table accepted</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/crafting-table-required-failure.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/crafting-table-required-failure.png" alt="Crafting table required error message" width="100%">
+    </a>
+    <br><strong>Out-of-range protection</strong>
+  </p>
+
+</details>
+
 ## Small Recipe Bypass
 
 Small recipes can ignore the crafting-table requirement:

@@ -89,6 +89,25 @@ Crafting-table triggers apply only in `COMMAND` mode, only when `requirements.cr
   </tr>
 </table>
 
+<details>
+  <summary>View larger auto-pack trigger screenshots</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-pickup-actionbar-success.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-pickup-actionbar-success.png" alt="Auto-pack pickup trigger compressing loose iron into ingots and nuggets" width="100%">
+    </a>
+    <br><strong>Pickup trigger</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-crafting-table-trigger.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-crafting-table-trigger.png" alt="Auto-pack trigger packing redstone after crafting-table access is available" width="100%">
+    </a>
+    <br><strong>Crafting-table trigger</strong>
+  </p>
+
+</details>
+
 ## Timing
 
 ```yml
@@ -151,5 +170,17 @@ message:
   <br><strong>Inventory-full actionbar</strong><br>
   Failed automatic attempts can stay in the actionbar instead of filling chat.
 </p>
+
+<details>
+  <summary>View larger inventory-full actionbar screenshot</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-inventory-full-actionbar.png" alt="Auto-pack inventory-full actionbar warning showing the number of slots needed" width="100%">
+    </a>
+    <br><strong>Inventory-full actionbar</strong>
+  </p>
+
+</details>
 
 Auto-pack uses the same core conversion flow as manual packing, including recipe validation, player exclusions, inventory simulation, multi-tier chaining, and inventory-full checks.

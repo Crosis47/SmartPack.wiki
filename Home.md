@@ -93,6 +93,39 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
   </tr>
 </table>
 
+<details>
+  <summary>View larger visual tour screenshots</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-iron-success.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-iron-success.png" alt="Iron ingots packed into iron blocks with chat summary" width="100%">
+    </a>
+    <br><strong>Fast inventory packing</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png" alt="Gold nuggets packed through ingots into gold blocks" width="100%">
+    </a>
+    <br><strong>Multi-tier compression</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="100%">
+    </a>
+    <br><strong>Player exclusions overview</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/inventory-full-summary.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/inventory-full-summary.png" alt="Inventory full warning after attempting to pack redstone" width="100%">
+    </a>
+    <br><strong>Inventory safety warning</strong>
+  </p>
+
+</details>
+
 ## Project Background
 
 SmartPack is a fork of the original MinecraftCondensePlugin by `rd156`. The current fork reworks the plugin around the SmartPack name, `/pack` command, `smartpack.*` permissions, player exclusions, optional Smart Packer item mode, auto-pack, and a safer configurable packing flow.

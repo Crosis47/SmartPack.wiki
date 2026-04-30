@@ -79,6 +79,18 @@ With enough gold nuggets, SmartPack can pack nuggets into ingots, then continue 
   </a>
 </p>
 
+<details>
+  <summary>View larger multi-tier packing screenshot</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/manual-pack-gold-chain.png" alt="Gold nuggets packed through ingots into gold blocks" width="100%">
+    </a>
+    <br><strong>Multi-tier compression</strong>
+  </p>
+
+</details>
+
 ## Ordering
 
 The default config keeps lower-tier inputs before higher-tier inputs so chains are easy to read:

@@ -58,6 +58,18 @@ The Smart Packer tooltip lists both interactions, and the same inventory view ca
   The tooltip documents right-click and shift-right-click behavior while the chat summary shows a completed pack run.
 </p>
 
+<details>
+  <summary>View larger Smart Packer interaction screenshot</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png" alt="Smart Packer tooltip shown after packing materials from inventory" width="100%">
+    </a>
+    <br><strong>Smart Packer interactions</strong>
+  </p>
+
+</details>
+
 ## Allowing `/pack` In Item Mode
 
 By default, item mode requires item activation. Server owners can also allow `/pack` while the player is carrying a Smart Packer:
@@ -105,3 +117,15 @@ Recipe rows must be 1 to 3 characters wide, all rows must have the same width, a
   <br><strong>Crafted Smart Packer item</strong><br>
   The configured recipe creates a named crafting table item with a glint.
 </p>
+
+<details>
+  <summary>View larger Smart Packer recipe screenshot</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-recipe.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-recipe.png" alt="Smart Packer crafting recipe in the crafting table interface" width="100%">
+    </a>
+    <br><strong>Smart Packer recipe</strong>
+  </p>
+
+</details>
