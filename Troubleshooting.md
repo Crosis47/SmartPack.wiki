@@ -133,7 +133,7 @@ activation:
   mode: SMART_PACKER_ITEM
 ```
 
-After changing activation mode, restart the server.
+After changing activation mode, run `/pack reload`.
 
 Also check that every recipe shape key has a valid material:
 
@@ -183,9 +183,7 @@ Run:
   </a>
 </p>
 
-If the change affects `activation.mode`, restart the server.
-
-Watch the server console for SmartPack config warnings after reload or startup.
+Watch the server console for SmartPack config warnings after reload.
 
 ## Console Warns About Non-Reversible Recipes
 

@@ -50,7 +50,7 @@ Supported modes:
 | `COMMAND` | Players use `/pack` |
 | `SMART_PACKER_ITEM` | Players right-click a crafted Smart Packer item |
 
-Changing `activation.mode` requires a server restart so recipe registration and item cleanup can settle cleanly.
+Run `/pack reload` after changing `activation.mode` so recipe registration and item cleanup can refresh.
 
 See [[Activation Modes|Activation-Modes]] for the full mode guide.
 

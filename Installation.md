@@ -30,7 +30,7 @@ smartpack-<version>.jar
 2. Place the SmartPack jar in the server's `plugins/` directory.
 3. Start the server once.
 4. Edit `plugins/SmartPack/config.yml` if needed.
-5. Run `/pack reload` or restart the server after config changes.
+5. Run `/pack reload` after config changes.
 
 ## Files Created By The Plugin
 

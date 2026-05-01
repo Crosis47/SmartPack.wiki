@@ -14,7 +14,7 @@ activation:
   mode: COMMAND
 ```
 
-Changing activation mode requires a server restart.
+Run `/pack reload` after changing activation mode.
 
 ## Command Mode
 
@@ -108,6 +108,25 @@ message:
     </td>
   </tr>
 </table>
+
+<details>
+  <summary>View larger Smart Packer cooldown screenshots</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-active-actionbar.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-active-actionbar.png" alt="Smart Packer tooltip showing an active cooldown timer with the cooling down ActionBar message" width="100%">
+    </a>
+    <br><strong>Active cooldown</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-ready-actionbar.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-ready-actionbar.png" alt="Smart Packer ready ActionBar message after the cooldown ends" width="100%">
+    </a>
+    <br><strong>Ready again</strong>
+  </p>
+
+</details>
 
 ## Allowing `/pack` In Item Mode
 

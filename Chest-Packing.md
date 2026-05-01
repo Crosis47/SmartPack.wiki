@@ -84,6 +84,25 @@ This makes it clear that the chest inventory was checked, not the player's inven
   </tr>
 </table>
 
+<details>
+  <summary>View larger chest feedback screenshots</summary>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/chest-pack-no-target.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/chest-pack-no-target.png" alt="Pack chest command warning when the player is not looking at a chest within interaction range" width="100%">
+    </a>
+    <br><strong>No chest targeted</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/chest-pack-no-materials.png">
+      <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/chest-pack-no-materials.png" alt="Chest-specific no valid materials to pack message" width="100%">
+    </a>
+    <br><strong>No chest materials</strong>
+  </p>
+
+</details>
+
 ## Cooldowns
 
 If Smart Packer cooldown mode is enabled, chest packing through the Smart Packer item starts and respects the same per-player cooldown as player-inventory packing.
