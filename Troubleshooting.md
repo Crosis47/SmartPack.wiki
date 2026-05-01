@@ -18,6 +18,17 @@ Check:
   </a>
 </p>
 
+## Chest Says Nothing Can Be Packed
+
+If chest packing reports that the chest has no valid materials, check:
+
+- The chest contains materials listed under `pack:`.
+- The material is not excluded for that player.
+- The recipe was not disabled by reversible validation.
+- The configured input and output material names are valid.
+
+Chest packing uses `message.error.chest_nothing_to_pack` so players can tell the chest inventory was checked.
+
 ## Player Lacks Permission
 
 Permissions:
@@ -25,7 +36,9 @@ Permissions:
 | Action | Required Permission |
 | --- | --- |
 | Use `/pack` | `smartpack.use` |
+| Use `/pack chest` or Smart Packer chest packing | `smartpack.use` and `smartpack.chest` |
 | Use `/pack auto` in command mode | `smartpack.use` and `smartpack.auto` |
+| Bypass Smart Packer item cooldowns | `smartpack.cooldown.bypass` |
 | Reload config | `smartpack.reload` |
 
 `smartpack.use` defaults to `true`, but permission plugins can override it.
@@ -72,21 +85,44 @@ Check all of these:
 - The player has `smartpack.use`.
 - The player has `smartpack.auto`.
 - The player has enabled their preference with `/pack auto` in command mode, or by shift-right-clicking the Smart Packer item in item mode.
-- The current activation mode is allowed under `auto_pack.modes.*`.
 - The relevant trigger is enabled under `auto_pack.triggers.*`.
 - The player is not still inside `auto_pack.cooldown_ticks`.
+- Smart Packer cooldown mode is not enabled.
 
 For Smart Packer item mode, also check:
 
 ```yml
 auto_pack:
-  modes:
-    smart_packer_item: true
   smart_packer_item:
     require_item: true
 ```
 
 If `require_item` is true, the player must carry a Smart Packer.
+
+## Smart Packer Cooldown Never Shows Auto Mode
+
+This is expected when cooldown mode is enabled:
+
+```yml
+activation:
+  smart_packer_item:
+    cooldown:
+      enabled: true
+```
+
+Cooldown mode disables auto-pack and replaces the Smart Packer auto-mode tooltip lines with a live cooldown timer.
+
+## `/pack chest` Does Not Find A Chest
+
+Check:
+
+- `activation.mode` is `COMMAND`.
+- `chest_pack.enabled` is true.
+- `chest_pack.command` is true.
+- The player has `smartpack.chest`.
+- The player is looking directly at a chest or trapped chest within block interaction range.
+
+In `SMART_PACKER_ITEM` mode, chest packing is done by opening a chest and right-clicking the Smart Packer item instead of running `/pack chest`.
 
 ## Smart Packer Recipe Does Not Exist
 

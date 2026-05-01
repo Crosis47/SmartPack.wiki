@@ -28,6 +28,7 @@ In command mode:
 
 - `requirements.*` crafting-table settings are enforced.
 - Auto-pack follows command-mode crafting-table requirements.
+- `/pack chest` can pack a chest the player is looking at, if `chest_pack.command` is enabled.
 - Smart Packer items are cleaned up from online players on startup, reload, and player join.
 
 ## Smart Packer Item Mode
@@ -40,15 +41,17 @@ In Smart Packer item mode:
 - The Smart Packer item cannot be placed as a block.
 - The Smart Packer recipe is registered only while item mode is active.
 - The item has custom persistent data so ordinary crafting tables are not treated as Smart Packers.
+- Right-clicking the Smart Packer while a chest inventory is open can pack that chest, if `chest_pack.smart_packer_item` is enabled.
 
 ## Item Interactions
 
 | Interaction | Behavior |
 | --- | --- |
-| Right-click Smart Packer in player inventory | Pack now |
+| Right-click Smart Packer in player inventory | Pack the player inventory |
+| Right-click Smart Packer while a chest inventory is open | Pack the chest inventory |
 | Shift-right-click Smart Packer in player inventory | Enable auto-pack for that player, if available |
 
-The Smart Packer tooltip lists both interactions, and the same inventory view can show the result of a completed pack run.
+The Smart Packer tooltip lists the core interactions, and the same inventory view can show the result of a completed pack run.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png">
@@ -57,6 +60,54 @@ The Smart Packer tooltip lists both interactions, and the same inventory view ca
   <br><strong>Smart Packer interactions</strong><br>
   The tooltip documents right-click and shift-right-click behavior while the chat summary shows a completed pack run.
 </p>
+
+## Smart Packer Cooldown Mode
+
+Smart Packer item mode can require a cooldown between item uses:
+
+```yml
+activation:
+  smart_packer_item:
+    cooldown:
+      enabled: true
+      seconds: 10
+```
+
+When cooldown mode is enabled:
+
+- Auto-pack is disabled.
+- The Smart Packer tooltip no longer shows auto-mode guidance.
+- The tooltip shows the remaining cooldown time and updates once per second.
+- Players receive an ActionBar message when the Smart Packer is ready again.
+- Players with `smartpack.cooldown.bypass` skip the cooldown.
+
+Messages:
+
+```yml
+message:
+  info:
+    smart_packer_cooldown_active: "Smart Packer cooling down: [time]."
+    smart_packer_cooldown_ready: "Smart Packer ready."
+```
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-active-actionbar.png">
+        <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-active-actionbar.png" alt="Smart Packer tooltip showing an active cooldown timer with the cooling down ActionBar message" width="100%" title="Click to view full size">
+      </a>
+      <br><strong>Active cooldown</strong><br>
+      The tooltip timer and ActionBar warning use the same cooldown state.
+    </td>
+    <td width="50%">
+      <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-ready-actionbar.png">
+        <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-cooldown-ready-actionbar.png" alt="Smart Packer ready ActionBar message after the cooldown ends" width="100%" title="Click to view full size">
+      </a>
+      <br><strong>Ready again</strong><br>
+      Players get a short ActionBar notice when the Smart Packer can be used again.
+    </td>
+  </tr>
+</table>
 
 ## Allowing `/pack` In Item Mode
 

@@ -9,6 +9,7 @@
 - [[Commands and Permissions|Commands-and-Permissions]]
 - [[Configuration]]
 - [[Activation Modes|Activation-Modes]]
+- [[Chest Packing|Chest-Packing]]
 - [[Auto-Pack]]
 - [[Player Exclusions|Player-Exclusions]]
 - [[Recipe Configuration|Recipe-Configuration]]

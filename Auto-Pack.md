@@ -18,8 +18,8 @@ Auto-pack runs only when all of these are true:
 | Server enabled | `auto_pack.enabled: true` |
 | Player preference enabled | `/pack auto` in command mode, shift-right-clicking a Smart Packer in item mode, or saved default |
 | Permission | Player has `smartpack.use` and `smartpack.auto` |
-| Mode allowed | Current activation mode is enabled under `auto_pack.modes.*` |
 | Trigger enabled | The matching `auto_pack.triggers.*` setting is true |
+| Cooldown mode off | Smart Packer item cooldown mode is not enabled |
 
 ## Player Toggle
 
@@ -29,9 +29,19 @@ In command mode, players can toggle their saved preference with:
 /pack auto
 ```
 
-In Smart Packer item mode, players enable auto-pack by shift-right-clicking the Smart Packer item if item-mode auto-pack is available. `/pack auto` is hidden from tab completion in this mode and directs players back to the item if typed manually.
+In Smart Packer item mode, players enable auto-pack by shift-right-clicking the Smart Packer item if auto-pack is available. `/pack auto` is hidden from tab completion in this mode and directs players back to the item if typed manually.
+
+If Smart Packer cooldown mode is enabled, auto-pack cannot run and shift-right-clicking the item reports that auto-pack is disabled while cooldown mode is active.
 
 The preference is stored in `player-exclusions.db`.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-cooldown-disabled-message.png">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-cooldown-disabled-message.png" alt="Auto-pack disabled message while Smart Packer cooldown mode is enabled" width="820" title="Click to view full size">
+  </a>
+  <br><strong>Cooldown mode disables auto-pack</strong><br>
+  When cooldown mode is active, Smart Packer item use stays manual and timed.
+</p>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/auto-pack-toggle-enabled.png">
@@ -49,6 +59,22 @@ auto_pack:
 ```
 
 This controls a player's default preference before they manually change it. The server-wide `auto_pack.enabled` setting and permissions are still required.
+
+## Activation Modes
+
+`auto_pack.enabled` controls whether auto-pack is available in the active activation mode.
+
+In `COMMAND` mode, auto-pack follows the normal crafting-table requirements.
+
+In `SMART_PACKER_ITEM` mode, auto-pack follows item-mode behavior and can require the player to carry a Smart Packer:
+
+```yml
+auto_pack:
+  smart_packer_item:
+    require_item: true
+```
+
+When `require_item` is true, the player must carry a Smart Packer item before automatic packing can run.
 
 ## Triggers
 
@@ -123,24 +149,17 @@ auto_pack:
 
 The short delay gives the server time to finish moving picked-up items into the player inventory.
 
-## Mode Controls
+## Smart Packer Cooldown Mode
 
 ```yml
-auto_pack:
-  modes:
-    command: true
-    smart_packer_item: false
-```
-
-In `COMMAND` mode, auto-pack follows the normal crafting-table requirements.
-
-In `SMART_PACKER_ITEM` mode, auto-pack is disabled by default. If enabled, it follows item-mode behavior and can require the player to carry a Smart Packer:
-
-```yml
-auto_pack:
+activation:
   smart_packer_item:
-    require_item: true
+    cooldown:
+      enabled: true
+      seconds: 10
 ```
+
+When Smart Packer cooldown mode is enabled, auto-pack is disabled. This keeps cooldown behavior predictable: Smart Packer item use is manual, timed, and reflected in the item tooltip instead of running automatically from pickups or other triggers.
 
 ## Feedback
 

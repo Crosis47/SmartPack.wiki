@@ -47,6 +47,7 @@ After the first startup, check these settings before opening the plugin to playe
 | --- | --- |
 | `activation.mode` | Chooses `/pack` command mode or crafted Smart Packer item mode |
 | `requirements.crafting_table_mode` | Controls when crafting tables are required |
+| `chest_pack.enabled` | Enables or disables chest inventory packing |
 | `auto_pack.enabled` | Enables or disables server-wide automatic packing |
 | `pack.*` | Controls the actual material conversions |
 | `validation.disable_non_reversible_recipes` | Can block custom recipes that do not appear reversible |
@@ -57,11 +58,11 @@ For a normal survival server:
 
 | Group | Permissions |
 | --- | --- |
-| Players | `smartpack.use` |
+| Players | `smartpack.use`, `smartpack.chest` if chest packing is allowed |
 | Trusted or donor groups | `smartpack.auto` |
-| Staff | `smartpack.reload` |
+| Staff | `smartpack.reload`, optionally `smartpack.cooldown.bypass` for testing |
 
-`smartpack.use` defaults to `true`, `smartpack.auto` defaults to `false`, and `smartpack.reload` defaults to `op`.
+`smartpack.use` and `smartpack.chest` default to `true`, `smartpack.auto` and `smartpack.cooldown.bypass` default to `false`, and `smartpack.reload` defaults to `op`.
 
 ## Updating
 

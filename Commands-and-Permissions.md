@@ -1,17 +1,18 @@
 # Commands and Permissions
 
-SmartPack exposes one player-facing command, `/pack`, with subcommands for exclusions, command-mode auto-pack, and config reloads.
+SmartPack exposes one player-facing command, `/pack`, with subcommands for chest packing, exclusions, command-mode auto-pack, and config reloads.
 
 ## Commands
 
 | Command | Description | Permission |
 | --- | --- | --- |
 | `/pack` | Pack configured materials the player is carrying | `smartpack.use` |
+| `/pack chest` | Pack the chest the player is looking at in command mode | `smartpack.use` and `smartpack.chest` |
 | `/pack exclude` | Open the player exclusion menu | `smartpack.use` |
 | `/pack auto` | Toggle automatic packing for the player in command mode | `smartpack.use` and `smartpack.auto` |
 | `/pack reload` | Reload plugin configuration | `smartpack.reload` |
 
-`/pack`, `/pack exclude`, and `/pack auto` are player-only. `/pack auto` is tab-completed only in command mode. `/pack reload` can be run by any command sender with permission.
+`/pack`, `/pack chest`, `/pack exclude`, and `/pack auto` are player-only. `/pack auto` is tab-completed only in command mode. `/pack chest` is tab-completed only in command mode when chest packing is enabled. `/pack reload` can be run by any command sender with permission.
 
 ## Permissions
 
@@ -19,6 +20,8 @@ SmartPack exposes one player-facing command, `/pack`, with subcommands for exclu
 | --- | --- | --- |
 | `smartpack.use` | Allows players to use SmartPack | `true` |
 | `smartpack.auto` | Allows automatic packing when `auto_pack.enabled` is true | `false` |
+| `smartpack.chest` | Allows packing chest inventories | `true` |
+| `smartpack.cooldown.bypass` | Allows bypassing the Smart Packer item cooldown | `false` |
 | `smartpack.reload` | Allows reloading the SmartPack config | `op` |
 
 ## Command Mode
@@ -29,6 +32,7 @@ Common flow:
 
 ```text
 /pack
+/pack chest
 /pack exclude
 /pack auto
 ```
@@ -39,8 +43,9 @@ When `activation.mode` is `SMART_PACKER_ITEM`, players trigger packing by right-
 
 | Interaction | Behavior |
 | --- | --- |
-| Right-click Smart Packer | Pack now |
-| Shift-right-click Smart Packer | Enable auto-pack for that player, if allowed |
+| Right-click Smart Packer | Pack the player inventory |
+| Right-click Smart Packer while a chest inventory is open | Pack the chest inventory |
+| Shift-right-click Smart Packer | Enable auto-pack for that player, if available |
 
 In item mode, `/pack` is normally redirected to the item interaction. Admins can allow command use in item mode with:
 
@@ -52,7 +57,9 @@ activation:
 
 When that setting is true, `/pack` works only if the player is carrying a Smart Packer.
 
-Auto mode in Smart Packer item mode is enabled by shift-right-clicking the Smart Packer item. `/pack auto` is not offered in tab completion for this mode; if typed manually, it tells the player to use the Smart Packer item.
+Auto mode in Smart Packer item mode is enabled by shift-right-clicking the Smart Packer item when auto-pack is available. `/pack auto` is not offered in tab completion for this mode; if typed manually, it tells the player to use the Smart Packer item.
+
+If Smart Packer cooldown mode is enabled, auto-pack is disabled and the Smart Packer item shows cooldown timing instead of auto-mode guidance. Players with `smartpack.cooldown.bypass` skip the item cooldown.
 
 ## Reload Behavior
 

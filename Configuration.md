@@ -11,11 +11,12 @@ The bundled default config is organized into major sections so server owners can
 | `config-version` | Internal config format marker |
 | `activation.*` | Command mode vs Smart Packer item mode |
 | `requirements.*` | Crafting-table requirement behavior |
-| `auto_pack.*` | Automatic packing triggers, cooldowns, and feedback |
+| `chest_pack.*` | Chest inventory packing controls |
 | `display.*` | Manual packing display controls |
+| `auto_pack.*` | Automatic packing triggers, cooldowns, and feedback |
+| `message.*` | Player-facing messages |
 | `validation.*` | Recipe validation and reversible-recipe checks |
 | `inventory_full.*` | Inventory-full slot estimation |
-| `message.*` | Player-facing messages |
 | `pack.*` | Material conversion recipes |
 
 ## Minimal Recipe Example
@@ -35,6 +36,11 @@ This allows 9 iron ingots to pack into 1 iron block.
 ```yml
 activation:
   mode: COMMAND
+  smart_packer_item:
+    allow_command_with_item: false
+    cooldown:
+      enabled: false
+      seconds: 10
 ```
 
 Supported modes:
@@ -47,6 +53,8 @@ Supported modes:
 Changing `activation.mode` requires a server restart so recipe registration and item cleanup can settle cleanly.
 
 See [[Activation Modes|Activation-Modes]] for the full mode guide.
+
+When `activation.smart_packer_item.cooldown.enabled` is true, Smart Packer item use has a per-player cooldown. The item tooltip shows a live cooldown timer, a ready ActionBar message is sent when the timer ends, and auto-pack is disabled while cooldown mode is active.
 
 ## Crafting Table Requirements
 
@@ -69,17 +77,42 @@ Supported crafting-table modes:
 
 These settings apply only when `activation.mode` is `COMMAND`.
 
+## Chest Packing
+
+```yml
+chest_pack:
+  enabled: true
+  command: true
+  smart_packer_item: true
+```
+
+Chest packing lets players pack placed chest inventories instead of only their own inventory.
+
+| Setting | Behavior |
+| --- | --- |
+| `enabled` | Master switch for all chest packing |
+| `command` | Allows `/pack chest` in command mode while looking at a chest within interaction range |
+| `smart_packer_item` | Allows Smart Packer item use to pack an open chest inventory |
+
+Players also need `smartpack.chest`.
+
 ## Auto-Pack
 
 ```yml
 auto_pack:
   enabled: false
   default_enabled: false
+  smart_packer_item:
+    require_item: true
   cooldown_ticks: 10
   delay_ticks: 2
 ```
 
 Auto-pack is disabled by default. Players need both `smartpack.use` and `smartpack.auto`, and each player must have their preference enabled through `/pack auto` in command mode or through the Smart Packer item in item mode unless `auto_pack.default_enabled` is changed.
+
+`auto_pack.enabled` controls auto-pack in the active activation mode. In Smart Packer item mode, `auto_pack.smart_packer_item.require_item` controls whether the player must carry a Smart Packer item before automatic packing can run.
+
+If Smart Packer cooldown mode is enabled, auto-pack is disabled regardless of `auto_pack.enabled`.
 
 See [[Auto-Pack]] for trigger and mode details.
 
@@ -109,6 +142,7 @@ Common placeholders:
 | `[output]` | Total final item count after packing |
 | `[items]` | Combined final material list |
 | `[slots]` | Additional inventory slots needed |
+| `[time]` | Remaining Smart Packer cooldown time |
 | `[range]` | Configured crafting-table range |
 | `[mode]` | Invalid configured crafting-table mode |
 

@@ -20,6 +20,7 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 - [[Commands and Permissions|Commands-and-Permissions]]
 - [[Configuration]]
 - [[Activation Modes|Activation-Modes]]
+- [[Chest Packing|Chest-Packing]]
 - [[Auto-Pack]]
 - [[Player Exclusions|Player-Exclusions]]
 - [[Recipe Configuration|Recipe-Configuration]]
@@ -38,6 +39,8 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 | Main command | `/pack` |
 | Player permission | `smartpack.use` |
 | Auto-pack permission | `smartpack.auto` |
+| Chest packing permission | `smartpack.chest` |
+| Cooldown bypass permission | `smartpack.cooldown.bypass` |
 | Admin permission | `smartpack.reload` |
 | Config file | `plugins/SmartPack/config.yml` |
 | Player data | `plugins/SmartPack/player-exclusions.db` |
@@ -48,6 +51,8 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 - Works directly from the player's inventory.
 - Supports manual command activation with `/pack`.
 - Supports an optional crafted Smart Packer item activation mode.
+- Packs chest inventories through `/pack chest` or the Smart Packer item.
+- Supports optional Smart Packer item cooldowns with live tooltip timers.
 - Supports trigger-based auto-pack with actionbar feedback.
 - Lets players skip materials through `/pack exclude`.
 - Simulates inventory changes before applying them to prevent item loss.
@@ -128,7 +133,7 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 
 ## Project Background
 
-SmartPack is a fork of the original MinecraftCondensePlugin by `rd156`. The current fork reworks the plugin around the SmartPack name, `/pack` command, `smartpack.*` permissions, player exclusions, optional Smart Packer item mode, auto-pack, and a safer configurable packing flow.
+SmartPack is a fork of the original MinecraftCondensePlugin by `rd156`. The current fork reworks the plugin around the SmartPack name, `/pack` command, `smartpack.*` permissions, player exclusions, chest packing, optional Smart Packer item mode, auto-pack, and a safer configurable packing flow.
 
 ## Source
 

@@ -1,19 +1,21 @@
 # Safety and Validation
 
-SmartPack is built around safe inventory changes. It simulates pack results before mutating the player's real inventory, then applies only conversions that can safely fit.
+SmartPack is built around safe inventory changes. It simulates pack results before mutating the target inventory, then applies only conversions that can safely fit.
 
 ## Inventory Simulation
 
-When a player runs `/pack`, SmartPack:
+When a player runs `/pack`, `/pack chest`, or the Smart Packer item, SmartPack:
 
 1. Loads configured recipes.
 2. Checks recipe-specific crafting-table requirements.
-3. Counts matching materials in the player's inventory.
+3. Counts matching materials in the target inventory.
 4. Simulates removing inputs and adding outputs.
 5. Applies successful conversions.
 6. Repeats until no more configured conversions can run.
 
 If an output would not fit, that conversion is left unchanged.
+
+For chest packing, the same safety checks target the chest inventory instead of the player's inventory.
 
 ## Inventory-Full Handling
 

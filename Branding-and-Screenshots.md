@@ -74,14 +74,23 @@ Additional assets:
 | `docs/screenshots/crafting-table-nearby-success.png` | Nearby crafting table success |
 | `docs/screenshots/nothing-to-pack-message.png` | No valid materials troubleshooting message |
 | `docs/screenshots/reload-success.png` | Config reload success confirmation |
+| `docs/screenshots/chest-pack-command-success.png` | `/pack chest` packing a targeted chest successfully |
+| `docs/screenshots/chest-pack-no-target.png` | `/pack chest` feedback when no chest is within interaction range |
+| `docs/screenshots/chest-pack-no-materials.png` | Chest-specific no valid materials message |
+| `docs/screenshots/smart-packer-chest-success.png` | Smart Packer right-click packing an open chest inventory |
+| `docs/screenshots/smart-packer-cooldown-active-actionbar.png` | Smart Packer tooltip timer and cooling-down ActionBar message |
+| `docs/screenshots/smart-packer-cooldown-ready-actionbar.png` | ActionBar message when the Smart Packer cooldown finishes |
+| `docs/screenshots/smart-packer-cooldown-tooltip.png` | Optional close-up of the Smart Packer cooldown tooltip |
+| `docs/screenshots/auto-pack-cooldown-disabled-message.png` | Feedback when auto-pack is unavailable because cooldown mode is enabled |
 
 ## Recommended Image Placement
 
 | Page | Assets |
 | --- | --- |
 | `Home` | `smartpack-hero.png`, `smartpack-features.png`, `manual-pack-iron-success.png`, `manual-pack-gold-chain.png`, `exclusions-menu-overview.png`, `inventory-full-summary.png` |
-| `Activation Modes` | `smart-packer-activation-success.png`, `smart-packer-required-message.png`, `smart-packer-recipe.png` |
-| `Auto-Pack` | `auto-pack-toggle-enabled.png`, `auto-pack-pickup-actionbar-success.png`, `auto-pack-crafting-table-trigger.png`, `auto-pack-inventory-full-actionbar.png` |
+| `Activation Modes` | `smart-packer-activation-success.png`, `smart-packer-cooldown-active-actionbar.png`, `smart-packer-cooldown-ready-actionbar.png`, `smart-packer-required-message.png`, `smart-packer-recipe.png` |
+| `Chest Packing` | `chest-pack-command-success.png`, `chest-pack-no-target.png`, `chest-pack-no-materials.png`, `smart-packer-chest-success.png` |
+| `Auto-Pack` | `auto-pack-toggle-enabled.png`, `auto-pack-cooldown-disabled-message.png`, `auto-pack-pickup-actionbar-success.png`, `auto-pack-crafting-table-trigger.png`, `auto-pack-inventory-full-actionbar.png` |
 | `Player Exclusions` | `exclusions-menu-overview.png`, `exclusions-tooltip-normal.png`, `exclusions-tooltip-next-run.png`, `exclusions-tooltip-persistent.png`, `exclusions-help-tooltip.png`, `exclusions-controls-apply-cancel.png`, `exclusions-skipped-materials-message.png` |
 | `Crafting Table Requirements` | `crafting-table-required-failure.png`, `crafting-table-nearby-success.png` |
 | `Recipe Configuration` | `manual-pack-gold-chain.png` |
