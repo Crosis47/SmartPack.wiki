@@ -1,36 +1,27 @@
 # Installation
 
-SmartPack runs on Paper servers and is built against the Paper API for Minecraft `1.21.11`.
+SmartPack is a server plugin for Paper. Players use their normal Minecraft client. See [[Bedrock Setup and Controls|Bedrock-Setup-and-Controls]] if your server accepts Bedrock connections through Geyser.
 
 ## Requirements
 
-| Requirement | Version |
+| Paper versions verified with the same SmartPack JAR | Server Java |
 | --- | --- |
-| Server | Paper `1.21.11` |
-| Java | `21` |
-| Build tool | Maven 3.x, when building from source |
+| `1.21.11` | `21+` |
+| `26.1.2` and `26.3` | `25+` |
 
-## Build From Source
-
-Clone the repository and build the plugin jar:
-
-```bash
-mvn clean package
-```
-
-The compiled jar is created in `target/` as:
-
-```text
-smartpack-<version>.jar
-```
+Paper `1.21.11` is the minimum supported version. The default build uses the Paper `26.3` API and emits Java 21 bytecode. See the [SmartPack 2.2.0 compatibility run](https://github.com/Crosis47/SmartPack/actions/runs/44757259156) for the compile and server checks.
 
 ## Install On A Server
 
-1. Stop the server.
-2. Place the SmartPack jar in the server's `plugins/` directory.
-3. Start the server once.
-4. Edit `plugins/SmartPack/config.yml` if needed.
-5. Run `/pack reload` after config changes.
+1. Download `smartpack-<version>.jar` from [GitHub Releases](https://github.com/Crosis47/SmartPack/releases/latest).
+2. Stop the server and put the JAR in `plugins/`. When upgrading, replace the old SmartPack JAR.
+3. Start the server. SmartPack creates its configuration in `plugins/SmartPack/`.
+4. Try `/pack` near a crafting table with at least nine iron ingots, then try `/pack exclude`.
+5. After editing `plugins/SmartPack/config.yml`, run `/pack reload`.
+
+## Build From Source
+
+Install JDK 25 or newer and Maven 3.x, then run `mvn clean package` from the SmartPack source checkout. The final JAR is `target/smartpack-<version>.jar`. Maven uses the repository's `.mvn/repository` cache.
 
 ## Files Created By The Plugin
 
@@ -60,7 +51,7 @@ For a normal survival server:
 | --- | --- |
 | Players | `smartpack.use`, `smartpack.chest` if chest packing is allowed |
 | Trusted or donor groups | `smartpack.auto` |
-| Staff | `smartpack.reload`, optionally `smartpack.cooldown.bypass` for testing |
+| Staff | `smartpack.use` and `smartpack.reload`, optionally `smartpack.cooldown.bypass` for testing |
 
 `smartpack.use` and `smartpack.chest` default to `true`, `smartpack.auto` and `smartpack.cooldown.bypass` default to `false`, and `smartpack.reload` defaults to `op`.
 
@@ -68,9 +59,4 @@ For a normal survival server:
 
 SmartPack merges new default config keys into existing configs and updates the internal `config-version` marker. Existing custom recipe entries are not intentionally replaced by the default file merge.
 
-After updating:
-
-1. Start the server or run `/pack reload`.
-2. Watch the console for config warnings.
-3. Review any new settings added to `config.yml`.
-4. Test `/pack` with a few configured materials before announcing the update.
+Back up `plugins/SmartPack/` before replacing the JAR so you can restore your config and player preferences. Start the server with the new JAR and check the console for config warnings. If you make config edits after startup, run `/pack reload` and test packing in your configured activation mode.

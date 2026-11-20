@@ -16,7 +16,7 @@ Auto-pack runs only when all of these are true:
 | Requirement | Details |
 | --- | --- |
 | Server enabled | `auto_pack.enabled: true` |
-| Player preference enabled | `/pack auto` in command mode, shift-right-clicking a Smart Packer in item mode, or saved default |
+| Player preference enabled | Enable auto-pack using the controls below, or use the server's configured default |
 | Permission | Player has `smartpack.use` and `smartpack.auto` |
 | Trigger enabled | The matching `auto_pack.triggers.*` setting is true |
 | Cooldown mode off | Smart Packer item cooldown mode is not enabled |
@@ -29,9 +29,9 @@ In command mode, players can toggle their saved preference with:
 /pack auto
 ```
 
-In Smart Packer item mode, players enable auto-pack by shift-right-clicking the Smart Packer item if auto-pack is available. `/pack auto` is hidden from tab completion in this mode and directs players back to the item if typed manually.
+In Smart Packer item mode, Java players shift-right-click their Smart Packer to toggle auto-pack on or off. Bedrock players hold the item, use it on a block, and select **Enable Auto** or **Disable Auto**. The item tooltip shows the saved state while auto-pack is available.
 
-If Smart Packer cooldown mode is enabled, auto-pack cannot run and shift-right-clicking the item reports that auto-pack is disabled while cooldown mode is active.
+If Smart Packer cooldown mode is enabled, auto-pack cannot run. The Bedrock auto action is hidden and the item tooltip shows cooldown information. On Java, trying the shift-right-click toggle reports that auto-pack is disabled in cooldown mode.
 
 The preference is stored in `player-exclusions.db`.
 
@@ -49,6 +49,13 @@ The preference is stored in `player-exclusions.db`.
   </a>
   <br><strong>Player auto-pack toggle</strong><br>
   Players get immediate feedback when their saved auto-pack preference changes.
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-smartpacker-tooltip.jpg">
+    <img src="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-smartpacker-tooltip.jpg" alt="Bedrock Smart Packer tooltip showing how to open its actions, pack a chest, and change the enabled auto mode" width="820" title="Click to view full size">
+  </a>
+  <br><strong>Bedrock Smart Packer tooltip with auto mode enabled</strong>
 </p>
 
 ## Default Preference

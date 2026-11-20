@@ -15,7 +15,7 @@ chest_pack:
 | --- | --- |
 | `enabled` | Master switch for all chest inventory packing |
 | `command` | Allows `/pack chest` in command mode |
-| `smart_packer_item` | Allows Smart Packer item use to pack an open chest inventory |
+| `smart_packer_item` | Enables the Smart Packer chest flow on both editions |
 
 Players need `smartpack.use` and `smartpack.chest`.
 
@@ -41,7 +41,9 @@ The player must be looking at a chest or trapped chest within their block intera
 
 ## Smart Packer Item Mode
 
-When `activation.mode` is `SMART_PACKER_ITEM`, players can open a chest and right-click the Smart Packer item in their own inventory. SmartPack packs the open chest inventory instead of the player inventory.
+### Java Edition
+
+Open a chest and right-click the Smart Packer in your own inventory. SmartPack packs the open chest.
 
 If no chest inventory is open, right-clicking the Smart Packer packs the player inventory as usual.
 
@@ -49,8 +51,23 @@ If no chest inventory is open, right-clicking the Smart Packer packs the player 
   <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-chest-success.png">
     <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-chest-success.png" alt="Smart Packer item packing an open chest inventory with the tooltip and packed result visible" width="820" title="Click to view full size">
   </a>
-  <br><strong>Smart Packer chest packing</strong><br>
+  <br><strong>Smart Packer chest packing on Java Edition</strong><br>
   The same item interaction packs an open chest instead of the player inventory.
+</p>
+
+### Bedrock Edition
+
+1. Hold the Smart Packer in your main hand and use it on a block to open its actions.
+2. Select **Pack Chest**.
+3. Within 15 seconds, use the held item on the chest you want to pack.
+
+The chest must open for you. A lock, obstruction, or protection plugin that prevents the chest from opening also prevents this Bedrock item action from changing its contents. If the selection expires, open the SmartPacker actions and choose **Pack Chest** again.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-packed-chest.jpg">
+    <img src="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-packed-chest.jpg" alt="Bedrock chest containing two packed copper blocks, with the Smart Packer in the player's hotbar" width="820" title="Click to view full size">
+  </a>
+  <br><strong>Packed copper blocks in an open Bedrock chest</strong>
 </p>
 
 ## Feedback

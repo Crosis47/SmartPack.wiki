@@ -2,7 +2,7 @@
 
 SmartPack includes ready-to-use branding and screenshot assets in the repository under `docs/branding` and `docs/screenshots`.
 
-Use raw GitHub URLs when embedding these images in GitHub Wiki pages. Embedded screenshot images are clickable and open the full-size PNG; dense screenshot groups can also use collapsed larger views.
+Use raw GitHub URLs when embedding these images in GitHub Wiki pages. Embedded screenshot images are clickable and open the full-size image; dense screenshot groups can also use collapsed larger views.
 
 Base URL:
 
@@ -50,20 +50,27 @@ Additional assets:
 
 ## Screenshot Catalog
 
+Screenshots in the main repository's `docs/screenshots/` directory show Java Edition. New Java and Bedrock captures live in this wiki's `images/` directory and use a [raw wiki image URL](https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-exclusions-permanent.jpg).
+
 | File | Suggested Wiki Use |
 | --- | --- |
 | `docs/screenshots/manual-pack-iron-success.png` | Basic iron packing and manual success summary |
 | `docs/screenshots/manual-pack-gold-chain.png` | Multi-tier gold nugget to block packing |
 | `docs/screenshots/inventory-full-summary.png` | Manual inventory-full warning and slot summary |
 | `docs/screenshots/smart-packer-recipe.png` | Smart Packer crafting recipe |
-| `docs/screenshots/smart-packer-activation-success.png` | Smart Packer tooltip and activation result |
-| `docs/screenshots/smart-packer-tooltip.png` | Alternate close tooltip-only Smart Packer shot |
+| `images/java-smartpacker-tooltip.jpg` | Current Java Smart Packer tooltip with auto mode enabled |
+| `docs/screenshots/smart-packer-activation-success.png` | Earlier Java inventory packing result |
+| `docs/screenshots/smart-packer-tooltip.png` | Earlier Java tooltip close-up. See [[Activation Modes|Activation-Modes]] for current controls. |
 | `docs/screenshots/smart-packer-required-message.png` | Command-use item requirement message |
 | `docs/screenshots/auto-pack-toggle-enabled.png` | Auto-pack preference toggle confirmation |
 | `docs/screenshots/auto-pack-pickup-actionbar-success.png` | Pickup-triggered auto-pack actionbar success |
 | `docs/screenshots/auto-pack-crafting-table-trigger.png` | Crafting-table-triggered auto-pack success |
 | `docs/screenshots/auto-pack-inventory-full-actionbar.png` | Auto-pack inventory-full actionbar warning |
-| `docs/screenshots/exclusions-menu-overview.png` | Exclusion menu overview |
+| `docs/screenshots/exclusions-menu-overview.png` | Java exclusion menu overview |
+| `images/bedrock-smartpacker-actions.jpg` | Native Bedrock SmartPacker action form with auto mode enabled |
+| `images/bedrock-packed-chest.jpg` | Packed copper blocks in the open Bedrock chest |
+| `images/bedrock-smartpacker-tooltip.jpg` | Bedrock Smart Packer instructions and auto-mode status |
+| `images/bedrock-exclusions-permanent.jpg` | Bedrock exclusion menu with the Permanent Edit Mode tooltip |
 | `docs/screenshots/exclusions-tooltip-normal.png` | Normal exclusion menu item state |
 | `docs/screenshots/exclusions-tooltip-next-run.png` | One-time next-run exclusion state |
 | `docs/screenshots/exclusions-tooltip-persistent.png` | Persistent exclusion state |
@@ -88,10 +95,11 @@ Additional assets:
 | Page | Assets |
 | --- | --- |
 | `Home` | `smartpack-hero.png`, `smartpack-features.png`, `manual-pack-iron-success.png`, `manual-pack-gold-chain.png`, `exclusions-menu-overview.png`, `inventory-full-summary.png` |
-| `Activation Modes` | `smart-packer-activation-success.png`, `smart-packer-cooldown-active-actionbar.png`, `smart-packer-cooldown-ready-actionbar.png`, `smart-packer-required-message.png`, `smart-packer-recipe.png` |
-| `Chest Packing` | `chest-pack-command-success.png`, `chest-pack-no-target.png`, `chest-pack-no-materials.png`, `smart-packer-chest-success.png` |
-| `Auto-Pack` | `auto-pack-toggle-enabled.png`, `auto-pack-cooldown-disabled-message.png`, `auto-pack-pickup-actionbar-success.png`, `auto-pack-crafting-table-trigger.png`, `auto-pack-inventory-full-actionbar.png` |
-| `Player Exclusions` | `exclusions-menu-overview.png`, `exclusions-tooltip-normal.png`, `exclusions-tooltip-next-run.png`, `exclusions-tooltip-persistent.png`, `exclusions-help-tooltip.png`, `exclusions-controls-apply-cancel.png`, `exclusions-skipped-materials-message.png` |
+| `Activation Modes` | `java-smartpacker-tooltip.jpg`, `smart-packer-cooldown-active-actionbar.png`, `smart-packer-cooldown-ready-actionbar.png`, `smart-packer-required-message.png`, `smart-packer-recipe.png` |
+| `Bedrock Setup and Controls` | `bedrock-smartpacker-actions.jpg` |
+| `Chest Packing` | `bedrock-packed-chest.jpg`, `chest-pack-command-success.png`, `chest-pack-no-target.png`, `chest-pack-no-materials.png`, `smart-packer-chest-success.png` |
+| `Auto-Pack` | `bedrock-smartpacker-tooltip.jpg`, `auto-pack-toggle-enabled.png`, `auto-pack-cooldown-disabled-message.png`, `auto-pack-pickup-actionbar-success.png`, `auto-pack-crafting-table-trigger.png`, `auto-pack-inventory-full-actionbar.png` |
+| `Player Exclusions` | `bedrock-exclusions-permanent.jpg`, `exclusions-menu-overview.png`, `exclusions-tooltip-normal.png`, `exclusions-tooltip-next-run.png`, `exclusions-tooltip-persistent.png`, `exclusions-help-tooltip.png`, `exclusions-controls-apply-cancel.png`, `exclusions-skipped-materials-message.png` |
 | `Crafting Table Requirements` | `crafting-table-required-failure.png`, `crafting-table-nearby-success.png` |
 | `Recipe Configuration` | `manual-pack-gold-chain.png` |
 | `Safety and Validation` | `inventory-full-summary.png`, `auto-pack-inventory-full-actionbar.png` |

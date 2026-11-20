@@ -5,7 +5,7 @@ SmartPack supports two activation modes:
 | Mode | Primary Player Action |
 | --- | --- |
 | `COMMAND` | Run `/pack` |
-| `SMART_PACKER_ITEM` | Right-click a crafted Smart Packer item |
+| `SMART_PACKER_ITEM` | Use a crafted Smart Packer item with the controls for your edition |
 
 Set the mode in `config.yml`:
 
@@ -33,7 +33,7 @@ In command mode:
 
 ## Smart Packer Item Mode
 
-`SMART_PACKER_ITEM` registers a custom crafted item named **Smart Packer**. Players right-click it from their inventory to pack materials.
+`SMART_PACKER_ITEM` registers a custom crafted item named **Smart Packer**. Its tooltip shows the controls for the player carrying it and the player's auto-mode status when available.
 
 In Smart Packer item mode:
 
@@ -41,25 +41,30 @@ In Smart Packer item mode:
 - The Smart Packer item cannot be placed as a block.
 - The Smart Packer recipe is registered only while item mode is active.
 - The item has custom persistent data so ordinary crafting tables are not treated as Smart Packers.
-- Right-clicking the Smart Packer while a chest inventory is open can pack that chest, if `chest_pack.smart_packer_item` is enabled.
+- Item-mode chest packing requires `chest_pack.enabled` and `chest_pack.smart_packer_item`, plus chest packing permission.
 
-## Item Interactions
+### Java Edition
 
 | Interaction | Behavior |
 | --- | --- |
 | Right-click Smart Packer in player inventory | Pack the player inventory |
 | Right-click Smart Packer while a chest inventory is open | Pack the chest inventory |
-| Shift-right-click Smart Packer in player inventory | Enable auto-pack for that player, if available |
-
-The Smart Packer tooltip lists the core interactions, and the same inventory view can show the result of a completed pack run.
+| Shift-right-click Smart Packer in player inventory | Toggle auto-pack for that player, if available |
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png">
-    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/smart-packer-activation-success.png" alt="Smart Packer tooltip shown after packing materials from inventory" width="820" title="Click to view full size">
+  <a href="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/java-smartpacker-tooltip.jpg">
+    <img src="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/java-smartpacker-tooltip.jpg" alt="Java inventory Smart Packer tooltip showing Auto mode: Enabled and shift-right-click to toggle" width="820" title="Click to view full size">
   </a>
-  <br><strong>Smart Packer interactions</strong><br>
-  The tooltip documents right-click and shift-right-click behavior while the chat summary shows a completed pack run.
+  <br><strong>Java Smart Packer tooltip with auto mode enabled</strong>
 </p>
+
+### Bedrock Edition
+
+1. Hold the crafted Smart Packer in your main hand and use it on a block.
+2. Select **Pack Inventory** to pack your carried materials or **Pack Chest** to start the [chest flow](Chest-Packing#bedrock-edition).
+3. Use **Enable Auto** or **Disable Auto** to change your preference when the server and your permissions allow it.
+
+If the server cannot send the native form, the SmartPacker actions open in a chest-style menu. See [[Bedrock Setup and Controls|Bedrock-Setup-and-Controls]] for server setup.
 
 ## Smart Packer Cooldown Mode
 

@@ -17,6 +17,7 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 ## Quick Links
 
 - [[Installation]]
+- [[Bedrock Setup and Controls|Bedrock-Setup-and-Controls]]
 - [[Commands and Permissions|Commands-and-Permissions]]
 - [[Configuration]]
 - [[Activation Modes|Activation-Modes]]
@@ -34,14 +35,15 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 | Area | Details |
 | --- | --- |
 | Platform | Paper |
-| Minecraft API | `1.21.11` |
-| Java | `21` |
+| Paper compatibility | `1.21.11`, `26.1.2`, and `26.3` verified with the same JAR |
+| Server Java | `21+` for Paper `1.21.11`, `25+` for Paper `26.x` |
+| Bedrock | Geyser-Spigot or Floodgate detection on the Paper backend |
 | Main command | `/pack` |
 | Player permission | `smartpack.use` |
 | Auto-pack permission | `smartpack.auto` |
 | Chest packing permission | `smartpack.chest` |
 | Cooldown bypass permission | `smartpack.cooldown.bypass` |
-| Admin permission | `smartpack.reload` |
+| Reload permissions | `smartpack.use` and `smartpack.reload` |
 | Config file | `plugins/SmartPack/config.yml` |
 | Player data | `plugins/SmartPack/player-exclusions.db` |
 
@@ -55,6 +57,7 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
 - Supports optional Smart Packer item cooldowns with live tooltip timers.
 - Supports trigger-based auto-pack with actionbar feedback.
 - Lets players skip materials through `/pack exclude`.
+- Gives detected Bedrock players a SmartPacker action menu and an **Edit Mode** button for exclusions.
 - Simulates inventory changes before applying them to prevent item loss.
 - Reports inventory-full failures with slot estimates.
 - Supports configurable crafting-table requirements.
@@ -85,7 +88,7 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
       <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png">
         <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="100%" title="Click to view full size">
       </a>
-      <br><strong>Player exclusions</strong><br>
+      <br><strong>Player exclusions on Java Edition</strong><br>
       Players can skip specific configured inputs for one run or persistently.
     </td>
     <td width="50%">
@@ -119,7 +122,7 @@ SmartPack is designed for storage-style conversions such as nuggets to ingots, i
     <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png">
       <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="100%">
     </a>
-    <br><strong>Player exclusions overview</strong>
+    <br><strong>Java Edition exclusions overview</strong>
   </p>
 
   <p align="center">

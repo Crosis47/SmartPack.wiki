@@ -2,7 +2,7 @@
 
 SmartPack is configured in `plugins/SmartPack/config.yml`.
 
-The bundled default config is organized into major sections so server owners can decide how packing is triggered, what recipes exist, what requirements apply, and how messages are shown.
+See the [bundled default config](https://github.com/Crosis47/SmartPack/blob/v2.2.0/src/main/resources/config.yml) for the complete list of settings. Bedrock detection uses the optional integrations described in [[Bedrock Setup and Controls|Bedrock-Setup-and-Controls]].
 
 ## Main Sections
 
@@ -48,7 +48,7 @@ Supported modes:
 | Mode | Behavior |
 | --- | --- |
 | `COMMAND` | Players use `/pack` |
-| `SMART_PACKER_ITEM` | Players right-click a crafted Smart Packer item |
+| `SMART_PACKER_ITEM` | Java players right-click the Smart Packer in their inventory. Detected Bedrock players hold it and use it on a block. |
 
 Run `/pack reload` after changing `activation.mode` so recipe registration and item cleanup can refresh.
 
@@ -92,9 +92,9 @@ Chest packing lets players pack placed chest inventories instead of only their o
 | --- | --- |
 | `enabled` | Master switch for all chest packing |
 | `command` | Allows `/pack chest` in command mode while looking at a chest within interaction range |
-| `smart_packer_item` | Allows Smart Packer item use to pack an open chest inventory |
+| `smart_packer_item` | Enables the item-mode chest flow on Java and Bedrock |
 
-Players also need `smartpack.chest`.
+Players need `smartpack.use` and `smartpack.chest`. See [[Chest Packing|Chest-Packing]] for the controls on each edition.
 
 ## Auto-Pack
 
@@ -130,7 +130,7 @@ If `include_nearby_pickups` is true, the estimate can include item entities that
 
 ## Messages
 
-All player-facing messages live under `message.*`.
+The `message.*` section controls packing feedback and other configurable messages. For the Bedrock item-mode chest flow, `message.info.bedrock_chest_selected` prompts the player to use the item on the chest and `message.error.bedrock_chest_open_failed` appears if it does not open.
 
 Common placeholders:
 

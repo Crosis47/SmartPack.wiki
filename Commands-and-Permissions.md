@@ -10,9 +10,11 @@ SmartPack exposes one player-facing command, `/pack`, with subcommands for chest
 | `/pack chest` | Pack the chest the player is looking at in command mode | `smartpack.use` and `smartpack.chest` |
 | `/pack exclude` | Open the player exclusion menu | `smartpack.use` |
 | `/pack auto` | Toggle automatic packing for the player in command mode | `smartpack.use` and `smartpack.auto` |
-| `/pack reload` | Reload plugin configuration | `smartpack.reload` |
+| `/pack reload` | Reload plugin configuration | `smartpack.use` and `smartpack.reload` |
 
-`/pack`, `/pack chest`, `/pack exclude`, and `/pack auto` are player-only. `/pack auto` is tab-completed only in command mode. `/pack chest` is tab-completed only in command mode when chest packing is enabled. `/pack reload` can be run by any command sender with permission.
+`/pack`, `/pack chest`, `/pack exclude`, and `/pack auto` are player-only. The console and players with the required permissions can use `/pack reload`.
+
+Type `/pack` followed by a space to see available subcommands. Suggestions follow your permissions and the server settings. `chest` appears in command mode when `chest_pack.enabled` and `chest_pack.command` are both true. `auto` appears in command mode when auto-pack is available. Bedrock suggestions also require `command-suggestions: true` in Geyser.
 
 ## Permissions
 
@@ -39,13 +41,7 @@ Common flow:
 
 ## Smart Packer Item Mode
 
-When `activation.mode` is `SMART_PACKER_ITEM`, players trigger packing by right-clicking a crafted Smart Packer item in their own inventory.
-
-| Interaction | Behavior |
-| --- | --- |
-| Right-click Smart Packer | Pack the player inventory |
-| Right-click Smart Packer while a chest inventory is open | Pack the chest inventory |
-| Shift-right-click Smart Packer | Enable auto-pack for that player, if available |
+When `activation.mode` is `SMART_PACKER_ITEM`, Java players right-click the item in their inventory. Bedrock players hold the item and use it on a block to open the SmartPacker actions. See [[Activation Modes|Activation-Modes]] for the controls on each edition.
 
 In item mode, `/pack` is normally redirected to the item interaction. Admins can allow command use in item mode with:
 
@@ -57,7 +53,7 @@ activation:
 
 When that setting is true, `/pack` works only if the player is carrying a Smart Packer.
 
-Auto mode in Smart Packer item mode is enabled by shift-right-clicking the Smart Packer item when auto-pack is available. `/pack auto` is not offered in tab completion for this mode; if typed manually, it tells the player to use the Smart Packer item.
+In item mode, use the Smart Packer to toggle [[Auto-Pack]]. The `auto` and `chest` subcommands are available in command mode.
 
 If Smart Packer cooldown mode is enabled, auto-pack is disabled and the Smart Packer item shows cooldown timing instead of auto-mode guidance. Players with `smartpack.cooldown.bypass` skip the item cooldown.
 

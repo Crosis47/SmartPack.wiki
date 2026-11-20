@@ -39,7 +39,7 @@ Permissions:
 | Use `/pack chest` or Smart Packer chest packing | `smartpack.use` and `smartpack.chest` |
 | Use `/pack auto` in command mode | `smartpack.use` and `smartpack.auto` |
 | Bypass Smart Packer item cooldowns | `smartpack.cooldown.bypass` |
-| Reload config | `smartpack.reload` |
+| Reload config | `smartpack.use` and `smartpack.reload` |
 
 `smartpack.use` defaults to `true`, but permission plugins can override it.
 
@@ -84,7 +84,7 @@ Check all of these:
 - `auto_pack.enabled` is true.
 - The player has `smartpack.use`.
 - The player has `smartpack.auto`.
-- The player has enabled their preference with `/pack auto` in command mode, or by shift-right-clicking the Smart Packer item in item mode.
+- The player's preference is enabled. Use `/pack auto` in command mode, shift-right-click the item in Java item mode, or select **Enable Auto** from the Bedrock SmartPacker menu.
 - The relevant trigger is enabled under `auto_pack.triggers.*`.
 - The player is not still inside `auto_pack.cooldown_ticks`.
 - Smart Packer cooldown mode is not enabled.
@@ -122,7 +122,14 @@ Check:
 - The player has `smartpack.chest`.
 - The player is looking directly at a chest or trapped chest within block interaction range.
 
-In `SMART_PACKER_ITEM` mode, chest packing is done by opening a chest and right-clicking the Smart Packer item instead of running `/pack chest`.
+In `SMART_PACKER_ITEM` mode, use the [item-mode chest controls](Chest-Packing#smart-packer-item-mode) for your edition.
+
+## Bedrock Controls or Suggestions Are Missing
+
+- If the SmartPacker actions and the exclusion **Edit Mode** button are both missing, check that the Paper backend detects the session through Geyser-Spigot or Floodgate. For proxy setups, check the [Bedrock setup](Bedrock-Setup-and-Controls#server-setup).
+- If an inventory menu opens instead of a native SmartPacker form, select the same actions in that menu. The inventory menu is the fallback when the server cannot send the form.
+- If **Pack Chest** was selected but the chest did not pack, select it again and open the chest with the held SmartPacker within 15 seconds. Check that the chest can open normally and that item-mode chest packing and its permissions are enabled.
+- If the commands work but suggestions are missing, check Geyser's `command-suggestions` setting and the [[Command requirements|Commands-and-Permissions]].
 
 ## Smart Packer Recipe Does Not Exist
 

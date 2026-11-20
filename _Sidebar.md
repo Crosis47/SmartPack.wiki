@@ -6,6 +6,7 @@
 
 - [[Home]]
 - [[Installation]]
+- [[Bedrock Setup and Controls|Bedrock-Setup-and-Controls]]
 - [[Commands and Permissions|Commands-and-Permissions]]
 - [[Configuration]]
 - [[Activation Modes|Activation-Modes]]
@@ -21,5 +22,6 @@
 **Project**
 
 - [Repository](https://github.com/Crosis47/SmartPack)
+- [Releases](https://github.com/Crosis47/SmartPack/releases)
 - [Changelog](https://github.com/Crosis47/SmartPack/blob/master/CHANGELOG.md)
 - [License](https://github.com/Crosis47/SmartPack/blob/master/License.md)

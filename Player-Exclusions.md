@@ -4,21 +4,30 @@ Players can use `/pack exclude` to choose configured input materials that SmartP
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png">
-    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="SmartPack Exclusions menu showing configured inputs" width="560" title="Click to view full size">
+    <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-menu-overview.png" alt="Java Edition SmartPack Exclusions menu showing configured inputs" width="560" title="Click to view full size">
   </a>
+  <br><strong>Java Edition menu</strong>
 </p>
 
 ## Menu Controls
 
-| Action | Behavior |
-| --- | --- |
-| Left-click a material | Toggle a one-time next-run skip |
-| Right-click a material | Toggle a persistent skip |
-| Green apply button | Save current edits and close |
-| Close inventory normally | Save current edits |
-| Red cancel button | Revert all edits made during the current menu session |
+| Edition | Skip once | Skip every run |
+| --- | --- | --- |
+| Java | Left-click the material | Right-click the material |
+| Bedrock | Choose **Edit Mode: Next Run Only**, then click or tap the material | Choose **Edit Mode: Permanent**, then click or tap the material |
 
-Glowing slots indicate that an exclusion is currently active for that material.
+On Bedrock, the bottom-row **Edit Mode** button starts in **Next Run Only** each time you open the menu. Use the button to switch modes. Your selection stays active when changing pages.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-exclusions-permanent.jpg">
+    <img src="https://raw.githubusercontent.com/wiki/Crosis47/SmartPack/images/bedrock-exclusions-permanent.jpg" alt="Bedrock SmartPack Exclusions menu with the redstone torch tooltip reading Edit Mode: Permanent" width="820" title="Click to view full size">
+  </a>
+  <br><strong>Bedrock Edition permanent edit mode</strong>
+</p>
+
+On both editions, select the green **Apply Changes** button or close the menu normally to keep edits. The red **Cancel Changes** button restores both types of exclusions to the state when you opened the menu. Chat reports the final item changes when you apply or close the menu. Individual edits are silent, and canceling only reports that changes were canceled.
+
+Glowing slots have an active exclusion.
 
 ## One-Time Exclusions
 
@@ -34,9 +43,11 @@ Persistent exclusions are saved in:
 plugins/SmartPack/player-exclusions.db
 ```
 
-They remain active across sessions until the player toggles the material again in `/pack exclude`.
+They remain active across server restarts until the player toggles the material again using the permanent control for their edition.
 
 ## Exclusion States
+
+The Java Edition examples below show the three material states.
 
 <table>
   <tr>
@@ -99,7 +110,7 @@ They remain active across sessions until the player toggles the material again i
         <img src="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-help-tooltip.png" alt="Exclusion Help tooltip explaining menu controls" width="100%" title="Click to view full size">
       </a>
       <br><strong>Built-in help</strong><br>
-      The info item explains left-click, right-click, glowing slots, apply, and cancel behavior.
+      The Java help item explains left-click and right-click controls. On Bedrock, it explains the current edit mode and how to switch.
     </td>
     <td width="50%">
       <a href="https://raw.githubusercontent.com/Crosis47/SmartPack/master/docs/screenshots/exclusions-controls-apply-cancel.png">
